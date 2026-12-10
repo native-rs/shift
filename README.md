@@ -1,27 +1,46 @@
 <p align="center">
-  <img src="media/banner.gif" width="920" alt="shift · Каждому окну своё место.">
+  <a href="media/banner.gif">
+    <picture>
+      <source media="(prefers-reduced-motion: no-preference)" srcset="media/cover-motion.webp" type="image/webp">
+      <img src="media/cover.png" alt="Shift · Рабочий стол, где у каждого окна своё место" width="920" height="306">
+    </picture>
+  </a>
 </p>
 
-<h1 align="center">shift</h1>
-
-<p align="center">Поставь редактор, браузер и чат на свои места, чтобы вернуться к работе.</p>
+<h1 align="center">Shift · Рабочий стол, где у каждого окна своё место</h1>
 
 <p align="center">
-  <a href="https://github.com/native-rs"><img src="media/action-1.png" width="149" height="37" alt="Открыть native."></a>
-  <a href="https://github.com/native-rs/shift/issues"><img src="media/action-2.png" width="195" height="37" alt="Идеи и обратная связь"></a>
+  Поставь редактор, браузер и чат на свои места, чтобы вернуться к работе.
 </p>
 
 <p align="center">
-  <img src="media/badge-1.png" width="72" height="27" alt="Windows">
-  <img src="media/badge-2.png" width="97" height="27" alt="В разработке">
+  <a href="https://github.com/native-rs/shift/issues/new"><img src="media/cta-1.png" width="192" height="39" alt="Предложить сценарий"></a>
+  <a href="https://github.com/native-rs#компоненты"><img src="media/cta-2.png" width="152" height="39" alt="Все компоненты"></a>
 </p>
 
-> Проект в работе. Здесь описано, что готовится для первой версии.
+<p align="center">
+  <img src="media/status-1.png" width="80" height="27" alt="Windows">
+  <img src="media/status-2.png" width="108" height="27" alt="В разработке">
+</p>
+
+<p align="center">
+  <a href="#что-готовим">Что готовим</a> · <a href="#пример">Сценарий</a> · <a href="media/banner.gif">Открыть анимацию</a>
+</p>
+
+> Готовится первый выпуск.
 
 ## Что готовим
 
-- **Разложить окна.** Переставлять окна по зонам рабочего стола без ручной подгонки каждого края.
-- **Сохранить фокус.** Вызывать раскладку сочетанием клавиш, не отрываясь от текущего окна.
-- **Освободить место на экране.** Быстро менять композицию рабочего стола под задачу.
+<table>
+  <tr><td width="33%" valign="top"><strong>Разложить окна</strong><br>Переставлять окна по зонам рабочего стола без ручной подгонки каждого края.</td><td width="33%" valign="top"><strong>Сохранить фокус</strong><br>Вызывать раскладку сочетанием клавиш, не отрываясь от текущего окна.</td><td width="33%" valign="top"><strong>Освободить место на экране</strong><br>Быстро менять композицию рабочего стола под задачу.</td></tr>
+</table>
 
-<p align="center"><a href="https://github.com/native-rs">native. · Windows, refined.</a></p>
+## Пример
+
+**Редактор, браузер и чат на одном мониторе.** Разложить окна по зонам, переключить раскладку для следующей задачи и освободить место на экране с клавиатуры.
+
+## В составе native.
+
+[Ctrl](https://github.com/native-rs/ctrl) · [Run](https://github.com/native-rs/run)
+
+[Весь каталог](https://github.com/native-rs#компоненты)
