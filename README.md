@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/banner.webp" width="960" alt="shift · Каждому окну своё место.">
+  <img src="media/banner.gif" width="920" alt="shift · Каждому окну своё место.">
 </p>
 
 <h1 align="center">shift</h1>
