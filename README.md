@@ -5,7 +5,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/logo-dark.svg"><img src="media/logo-light.svg" width="24" height="24" alt=""></picture> Поставь редактор, браузер и чат на свои места, чтобы вернуться к работе.
 
-В разработке · [Предложить сценарий](https://github.com/native-rs/shift/issues/new)
+Планируем приложение. Сборок пока нет. · [Предложить сценарий](https://github.com/native-rs/shift/issues/new)
 
 ## Что готовим
 
